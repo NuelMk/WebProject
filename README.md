@@ -1,2 +1,2 @@
 # WebProject
-Web developer and Designer
+Web development  and Designing

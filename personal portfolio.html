@@ -1,0 +1,148 @@
+<!Doctype html>
+<head>
+    <title>Nuel|Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>NuelMk |<span> Web Developer & Designer</span></header>
+    <nav>
+        <a href="personal portfolio.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <div class="button">
+            <button id="theme-toggle">
+             🌙
+            </button>
+        </div>
+    </nav>
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Hello & Welcome to My Portfolio, I'm Nuel Mk 👋</h1>  
+            <h2>A creative<span>WEB DEVELOPER & DESIGNER</span></h2>         
+
+<p>I design & build modern, responsive, and visually engaging websites that help individuals and businesses build a strong online presence.
+From clean user interfaces to smooth user experiences, I focus on creating websites that not only look professional but also deliver results.
+Whether you're building your personal brand, showcasing your business, or launching your next project — I can help bring your ideas to life.</p>
+
+    <h2>**Let's build something amazing together.**</h2>
+
+        </div>
+    </section>
+    <section id="socials">
+                   
+  <div class="social-icons">
+
+    <a href="https://instagram.com/ybw.nuel" target="_blank" class="icon">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.tiktok.com/@ybw.nuel" target="_blank" class="icon">
+      <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok">
+    </a>
+
+    <a href="https://facebook.com/Ybw Nuel" target="_blank" class="icon">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+
+    <a href="https://x.com/ybw.nuel" target="_blank" class="icon">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968830.png" alt="X">
+    </a>
+
+  </div>
+</section>
+    <script>
+function toggleTheme() {
+    document.body.classList.toggle("dark-mode");
+}
+</script>
+<footer>
+    <p>&copy;2026 Nuel | All Rights Reserved</p>
+</footer>
+<script>
+const button =
+document.getElementById("theme-toggle");
+button.addEventListener(
+"click",
+function(){
+document.body.classList.toggle(
+"dark-theme"
+);
+
+if(
+document.body.classList.contains(
+"dark-theme"
+)
+){
+button.innerHTML="☀️";
+}else{
+button.innerHTML="🌙";
+}
+}
+);
+
+</script>
+<script>
+const button =
+document.getElementById(
+"theme-toggle"
+);
+
+/* LOAD SAVED THEME */
+
+if(
+localStorage.getItem(
+"theme"
+)==="dark"
+){
+document.body.classList.add(
+"dark-theme"
+);
+button.innerHTML="☀️";
+}
+
+/* SWITCH THEME */
+
+button.addEventListener(
+"click",
+()=>{
+document.body.classList.toggle(
+"dark-theme"
+);
+
+if(
+document.body.classList.contains(
+"dark-theme"
+)
+
+{
+localStorage.setItem(
+"theme",
+"dark"
+);
+button.innerHTML="☀️";
+}
+else{
+localStorage.setItem(
+"theme",
+"light"
+);
+button.innerHTML="🌙";
+}
+}
+);
+</script>
+<a
+href="https://wa.me/+254118906474"
+class="whatsapp-btn"
+target="_blank">
+
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+alt="WhatsApp">
+
+</a>
+</Body>
+</html>
